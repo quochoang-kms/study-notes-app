@@ -5,22 +5,22 @@ A modern, cross-platform study notes application built with React, Vite, and Cap
 ## 📸 Screenshots
 
 ### Subject Selection
-<!-- Add your screenshot here -->
-![Subject Selection](./screenshots/subject-selection.png)
 
-### Notes List View
-<!-- Add your screenshot here -->
-![Notes List](./screenshots/notes-list.png)
 
-### Add/Edit Note
-<!-- Add your screenshot here -->
-![Add Note](./screenshots/add-note.png)
+![](assets/20251113_090914_image.png)
 
-### Note Details
-<!-- Add your screenshot here -->
-![Note Details](./screenshots/note-details.png)
 
-## ✨ Features
+![](assets/20251113_091104_image.png)
+
+### Notes List View/ Add/Edit Note
+
+
+![](assets/20251113_091227_image.png)
+
+
+![](assets/20251113_091244_image.png)
+
+✨ Features
 
 - **📖 Multiple Subjects**: Pre-configured subjects including Math, Physics, Chemistry, English, Literature, Computer Science, History, and Geography
 - **📝 Note Management**: Create, read, update, and delete notes for each subject
@@ -42,6 +42,7 @@ A modern, cross-platform study notes application built with React, Vite, and Cap
 ## 📋 Prerequisites
 
 Before you begin, ensure you have the following installed:
+
 - [Node.js](https://nodejs.org/) (version 16 or higher)
 - [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
 - For mobile development: [Android Studio](https://developer.android.com/studio) (for Android)
@@ -49,21 +50,21 @@ Before you begin, ensure you have the following installed:
 ## 🚀 Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd study-notes-app
    ```
-
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
-
 3. **Run the development server**
+
    ```bash
    npm run dev
    ```
-
 4. **Open your browser**
    Navigate to `http://localhost:5173` (or the port shown in your terminal)
 
@@ -72,20 +73,20 @@ Before you begin, ensure you have the following installed:
 ### Android
 
 1. **Build the web assets**
+
    ```bash
    npm run build
    ```
-
 2. **Sync with Capacitor**
+
    ```bash
    npx cap sync android
    ```
-
 3. **Open in Android Studio**
+
    ```bash
    npx cap open android
    ```
-
 4. **Run the app** from Android Studio on an emulator or physical device
 
 ## 📖 Usage
@@ -128,16 +129,17 @@ study-notes-app/
 
 ## 🎨 Predefined Subjects
 
-| Subject | Icon | Color |
-|---------|------|-------|
-| Math (Toán học) | 🔢 | Green |
-| Physics (Vật lý) | ⚛️ | Blue |
-| Chemistry (Hóa học) | 🧪 | Orange |
-| English (Tiếng Anh) | 🇬🇧 | Pink |
-| Literature (Ngữ văn) | 📚 | Purple |
-| Computer Science (Tin học) | 💻 | Cyan |
-| History (Lịch sử) | 🏛️ | Brown |
-| Geography (Địa lý) | 🌍 | Blue Grey |
+
+| Subject                     | Icon | Color     |
+| ----------------------------- | ------ | ----------- |
+| Math (Toán học)           | 🔢   | Green     |
+| Physics (Vật lý)          | ⚛️ | Blue      |
+| Chemistry (Hóa học)       | 🧪   | Orange    |
+| English (Tiếng Anh)        | 🇬🇧 | Pink      |
+| Literature (Ngữ văn)      | 📚   | Purple    |
+| Computer Science (Tin học) | 💻   | Cyan      |
+| History (Lịch sử)         | 🏛️ | Brown     |
+| Geography (Địa lý)       | 🌍   | Blue Grey |
 
 ## 🤝 Contributing
 
