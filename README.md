@@ -4,21 +4,18 @@ A modern, cross-platform study notes application built with React, Vite, and Cap
 
 ## 📸 Screenshots
 
-### Subject Selection
-
+### Web View
+- Subject Selection
+- Notes List View/ Add/Edit Note
 
 ![](assets/20251113_090914_image.png)
-
-
-![](assets/20251113_091104_image.png)
-
-### Notes List View/ Add/Edit Note
-
-
 ![](assets/20251113_091227_image.png)
 
+### Mobile View
+- Subject Selection
+- Notes List View/ Add/Edit Note
 
-![](assets/20251113_091244_image.png)
+![](assets/20251113_091104_image.png)              ![](assets/20251113_091244_image.png)
 
 ✨ Features
 
